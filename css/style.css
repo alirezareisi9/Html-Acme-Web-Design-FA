@@ -1,0 +1,247 @@
+@font-face {
+    font-family: Vazir;
+    src: url('Vazir.eot');
+    src: url('Vazir.eot?#iefix') format('embedded-opentype'),
+         url('Vazir.woff2') format('woff2'),
+         url('Vazir.woff') format('woff'),
+         url('Vazir.ttf') format('truetype');
+    font-weight: normal;
+  }
+
+@font-face {
+    font-family: Vazir;
+    src: url('Vazir-Bold.eot');
+    src: url('Vazir-Bold.eot?#iefix') format('embedded-opentype'),
+         url('Vazir-Bold.woff2') format('woff2'),
+         url('Vazir-Bold.woff') format('woff'),
+         url('Vazir-Bold.ttf') format('truetype');
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: Vazir;
+    src: url('Vazir-Light.eot');
+    src: url('Vazir-Light.eot?#iefix') format('embedded-opentype'),
+         url('Vazir-Light.woff2') format('woff2'),
+         url('Vazir-Light.woff') format('woff'),
+         url('Vazir-Light.ttf') format('truetype');
+    font-weight: lighter;
+}
+
+body{
+    font:15px/1.5 Vazir;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+}
+
+/* Global */
+ul{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 80%;
+    overflow: hidden;
+    margin: auto;
+}
+
+.main-button{
+    padding: 10px 40px;
+    background-color: #e8491d;
+    border: none;
+    color: #fff;
+}
+
+.dark-section{
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Header */
+header{
+    background-color: #35424a;
+    min-height: 70px;
+    color: #fff;
+    border-bottom: 3px solid #e8491d;
+}
+
+header #branding{
+    float: right;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+header nav{
+    float: left;
+}
+
+header nav ul{
+    margin-top: 35px;
+}
+
+header nav li{
+    text-decoration: none;
+    display: inline;
+    font-size: 20px;
+    padding: 0 15px;
+}
+
+header nav li a{
+    text-decoration: none;
+    color: #fff;
+}
+
+header #branding span, header nav li #highlight{
+    color: #e8491d;
+    font-weight: bold;
+}
+
+header nav ul li a:hover{
+    color: #626060cc;
+}
+
+/* Showcase */
+#showcase{
+    background-color: #222222cc;
+    color: #fff;
+    text-align: center;
+    min-height: 400px;
+}
+
+#showcase h1{
+    font-size: 55px;
+    font-weight: bold;
+    margin: 100px 0 10px 0;
+}
+
+#showcase p{
+    font-size: 20px;
+}
+
+/* Join-box */
+#join-box{
+    background-color: #35424a;
+    color: #fff;
+    padding: 10px 0;
+}
+
+#join-box h1{
+    float: right;
+}
+
+#join-box form{
+    float: left;
+    margin-top: 18px;
+}
+
+#join-box form input{
+    padding: 8px 40px;
+}
+
+/* Boxes */
+#boxes{
+    margin-top: 50px;
+}
+
+#boxes .box{
+    width: 30%;
+    float: right;
+    text-align: center;
+    padding: 0 15px;
+}
+
+#boxes .box h3{
+    font-size: 23px;
+}
+
+#boxes .box p{
+    font-size: 17px;
+}
+
+/* MainAbout */
+#main-about{
+    margin-top: 20px;
+}
+
+#main-about #main-col{
+    float: right;
+    width: 65%;
+}
+
+/*Services */
+#services #main-services{
+    width: 65%;
+    float: right;
+}
+
+#services #main-services ul li{
+    background-color: #e6e6e6;
+    border: 1px solid #ccc;
+    padding: 20px;
+    list-style: none;
+    margin-top: 5px;
+}
+
+#services #main-services h1{
+    font-weight: bold;
+    font-size: 25px;
+}
+
+/* Sidebar */
+#sidebar{
+    width: 30%;
+    float: left;
+}
+
+/* Quote */
+#quote input, #quote textarea{
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Footer */
+footer{
+    background-color: #e8491d;
+    text-align: center;
+    color: #fff;
+    padding: 10px 0;
+    margin-top: 50px;
+}
+
+/* https://downloadly.ir/elearning/video-tutorials/the-complete-c-developer-course-8/ */
+
+/* MediaQueries */
+@media(max-width: 768px){
+    header #branding,
+    header nav,
+    #join-box h1,
+    #join-box form,
+    #boxes .box,
+    #sidebar,
+    #main #main-col,
+    #services #main-services
+    {
+        float: none;
+        text-align: center;
+        width: 100%;
+    }
+    header nav,#join-box form{
+        margin-bottom: 20px;
+    }
+    #showcase p{
+        margin-bottom: 100px;
+    }
+    #boxes{
+        padding-bottom: 15px;
+    }
+    #services .main-button{
+        width: 96%;
+        padding: 12px;
+    }
+}
